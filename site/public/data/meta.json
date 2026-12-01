@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30",
-  "data_until": "2026-11-29",
-  "latest_full_month": "2026-10",
-  "partial_month": "2026-11",
+  "last_updated": "2026-12-01",
+  "data_until": "2026-11-30",
+  "latest_full_month": "2026-11",
+  "partial_month": null,
   "state": "Selangor",
   "min_shops": 3,
   "first_month": "2022-01",
