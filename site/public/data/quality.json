@@ -60,6 +60,6 @@
     {"month":"2026-09","days":28,"last_day":"2026-09-29","price_rows":1742320,"state_rows":134707,"unknown_shop_rows":0,"unknown_item_rows":26191,"bad_price_rows":0,"duplicate_rows":0},
     {"month":"2026-10","days":22,"last_day":"2026-10-31","price_rows":1359706,"state_rows":102332,"unknown_shop_rows":0,"unknown_item_rows":19798,"bad_price_rows":0,"duplicate_rows":0},
     {"month":"2026-11","days":30,"last_day":"2026-11-30","price_rows":1912731,"state_rows":147924,"unknown_shop_rows":0,"unknown_item_rows":32992,"bad_price_rows":0,"duplicate_rows":0},
-    {"month":"2026-12","days":8,"last_day":"2026-12-10","price_rows":468755,"state_rows":37025,"unknown_shop_rows":0,"unknown_item_rows":6563,"bad_price_rows":0,"duplicate_rows":0}
+    {"month":"2026-12","days":9,"last_day":"2026-12-11","price_rows":505180,"state_rows":37071,"unknown_shop_rows":0,"unknown_item_rows":6563,"bad_price_rows":0,"duplicate_rows":0}
   ]
 }
