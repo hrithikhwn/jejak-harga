@@ -56,5 +56,6 @@
   {"month":"2026-07","food_cpi":175.3},
   {"month":"2026-08","food_cpi":175.8},
   {"month":"2026-09","food_cpi":176.1},
-  {"month":"2026-10","food_cpi":176.2}
+  {"month":"2026-10","food_cpi":176.2},
+  {"month":"2026-11","food_cpi":176.4}
 ]
